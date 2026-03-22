@@ -1,4 +1,4 @@
-# Day 9: Advanced Terraform Module Usage — Versioning, Gotchas, and Multi-Environment Reuse
+# Day 9: Advanced Terraform Module Usage... Versioning, Gotchas, and Multi-Environment Reuse
 
 Part of my 30 Day Terraform Challenge journey with AWS AI/ML UserGroup Kenya, Meru HashiCorp User Group, and EveOps.
 
@@ -26,8 +26,8 @@ The reusable module lives in its own repository:
 https://github.com/Chenzie2/terraform-aws-webserver-cluster
 
 Versions available:
-- v0.0.1 — initial release
-- v0.0.2 — added enable_autoscaling variable
+- v0.0.1 - initial release
+- v0.0.2 - added enable_autoscaling variable
 
 ## Prerequisites
 
@@ -70,7 +70,7 @@ Version pinning guarantees every engineer pulls the exact same module code. Dev 
 
 ## Author
 
-Grace Zawadi — Software Engineer
+Grace Zawadi, Software Engineer
 [LinkedIn](https://www.linkedin.com/in/gracezawadi) | [Medium](https://medium.com/@gracezawadi24)
 
 #30DayTerraformChallenge #AWSUserGroupKenya #EveOps
